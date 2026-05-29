@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Registration Form</title>
+
+</head>
+<body>
+    <form action="/action.php">
+    <header><h1>TechNavya 2026</h1>
+    <p>Welcome to the Annual College Technical Event. Register now and participate in exciting competitions!</p>
+    <hr>
+    <nav>
+        <a href="#about">About</a>
+        <a href="#schedule">Schedule</a>
+        <a href="#register">Register</a>
+    </nav>
+    </header>
+    <hr>
+    <main>
+    <section id="about">
+        <h2>About Event</h2>
+        <p>TechNavya 2026 is a college-level technical event organized for students interested in programming, web development, robotics, and cybersecurity.</p>
+          <p>Students can participate in coding contests, hackathons, quiz competitions, and workshops.</p>
+    </section>
+    <hr>
+    <section id="schedule">
+        <h2>Event Schedule</h2>
+        <table border="1" cellpadding="10">
+            <thead>
+                <tr>
+                    <th>Time</th>
+                    <th>Event</th>
+                    <th>Venue</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>10:00 AM</td>
+                    <td>Opening ceremony</td>
+                    <td>Academic Block-1</td>
+                </tr>
+                <tr>
+                    <td>11:00 AM</td>
+                    <td>Coding competition</td>
+                    <td>CSED Lab</td>
+                </tr>
+                <tr>
+                    <td>01:00 PM</td>
+                    <td>Web Development Workshop</td>
+                    <td>Seminar Hall</td>
+                </tr>
+                <tr>
+                    <td>03:00 PM</td>
+                    <td>Cybersecurity Quiz</td>
+                    <td>Academic Block-12</td>
+                </tr>
+            </tbody>
+        </table>
+        <hr>
+    </section>
+    <section id="register">
+     <h2>Event Registration Form</h2>
+     <form>
+        <label>Full Name:</label>
+        <br>
+        <input type="text" placeholder="Enter Your Name">
+        <br>
+        <br>
+        <label>E-Mail:</label>
+        <br>
+        <input type="text" placeholder="Enter Your Email">
+        <br>
+        <br>
+        <label>Phone Number:</label>
+        <br>
+        <input type="text" placeholder="Enter Your Number">
+        <br>
+        <br>
+        <label>Select Event:</label>
+        <br>
+        <label for="101">
+            <input type="radio" value="coding competion" name="competition" id="101">Coding competition
+        </label>
+        <br>
+        <label for="102">
+            <input type="radio" value="Web Development Workshop" name="competition" id="102">Web Development Workshop
+        </label>
+        <br>
+        <label for="103">
+            <input type="radio" value="cybersecurity quiz" name="competition" id="103">Cybersecurity Quiz
+        </label>
+        <br>
+        <br>
+        <label>Skills:</label>
+        <br>
+        <label for="java">
+            <input type="checkbox" value="java" name="skills" id="java">Java
+        </label>
+        <br>
+        <label for="python">
+            <input type="checkbox" value="python" name="skills" id="python">Python
+        </label>
+        <br>
+        <label for="html">
+            <input type="checkbox" value="html" name="skills" id="html">HTML
+        </label>
+        <br>
+        <br>
+        <label>Department</label>
+        <br>
+        <select name="department">
+            <option value="computer science engineering">Computer Science Engineering</option>
+            <option value="mechanical engineering">Mechanical Engineering</option>
+            <option value="electrical & electronics engineering">Electrical & Electronics Engineering</option>
+            <option value="civil engineering">Civil Engineering</option>
+        </select>
+        <br>
+        <br>
+        <label>Why do you want to participate?</label>
+        <br>
+        <textarea name="Write" placeholder="Why do you want to participate?" rows="5" cols="25"></textarea>
+        <br>
+        <br>
+        <input type="submit" value="Register">
+        <input type="reset" value="Clear">
+     </form>
+    </section>
+    </main>
+    <hr>
+    <footer><p>© 2026 TechNavya | All Rights Reserved</p></footer>
+</body>
+</html>
