@@ -4,11 +4,12 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Student Registration Form</title>
+    <link rel="stylesheet" href="style.css">
 
 </head>
 <body>
     <form action="/action.php">
-    <header><h1>TechNavya 2026</h1>
+    <header><h1>TechNavya 2026 GLA University</h1>
     <p>Welcome to the Annual College Technical Event. Register now and participate in exciting competitions!</p>
     <hr>
     <nav>
@@ -27,7 +28,7 @@
     <hr>
     <section id="schedule">
         <h2>Event Schedule</h2>
-        <table border="1" cellpadding="10">
+        <table border="1" cellpadding="10" id="t1">
             <thead>
                 <tr>
                     <th>Time</th>
@@ -41,7 +42,7 @@
                     <td>Opening ceremony</td>
                     <td>Academic Block-1</td>
                 </tr>
-                <tr>
+                <tr class="tr1">
                     <td>11:00 AM</td>
                     <td>Coding competition</td>
                     <td>CSED Lab</td>
@@ -51,7 +52,7 @@
                     <td>Web Development Workshop</td>
                     <td>Seminar Hall</td>
                 </tr>
-                <tr>
+                <tr class="tr1">
                     <td>03:00 PM</td>
                     <td>Cybersecurity Quiz</td>
                     <td>Academic Block-12</td>
@@ -63,37 +64,39 @@
     <section id="register">
      <h2>Event Registration Form</h2>
      <form>
-        <label>Full Name:</label>
+        <br>
+        <br>
+        <label id="l1">Full Name:</label>
         <br>
         <input type="text" placeholder="Enter Your Name">
         <br>
         <br>
-        <label>E-Mail:</label>
+        <label id="l2">E-Mail:</label>
         <br>
         <input type="text" placeholder="Enter Your Email">
         <br>
         <br>
-        <label>Phone Number:</label>
+        <label id="l3">Phone Number:</label>
         <br>
         <input type="text" placeholder="Enter Your Number">
         <br>
         <br>
-        <label>Select Event:</label>
+        <label id="l4">Select Event:</label>
         <br>
-        <label for="101">
-            <input type="radio" value="coding competion" name="competition" id="101">Coding competition
+        <label for="t101">
+            <input type="radio" value="coding competion" name="competition" id="t101">Coding competition
         </label>
         <br>
-        <label for="102">
-            <input type="radio" value="Web Development Workshop" name="competition" id="102">Web Development Workshop
+        <label for="t102">
+            <input type="radio" value="Web Development Workshop" name="competition" id="t102">Web Development Workshop
         </label>
         <br>
-        <label for="103">
-            <input type="radio" value="cybersecurity quiz" name="competition" id="103">Cybersecurity Quiz
+        <label for="t103">
+            <input type="radio" value="cybersecurity quiz" name="competition" id="t103">Cybersecurity Quiz
         </label>
         <br>
         <br>
-        <label>Skills:</label>
+        <label id="l5">Skills:</label>
         <br>
         <label for="java">
             <input type="checkbox" value="java" name="skills" id="java">Java
@@ -108,9 +111,9 @@
         </label>
         <br>
         <br>
-        <label>Department</label>
+        <label id="l6">Department</label>
         <br>
-        <select name="department">
+        <select name="department:">
             <option value="computer science engineering">Computer Science Engineering</option>
             <option value="mechanical engineering">Mechanical Engineering</option>
             <option value="electrical & electronics engineering">Electrical & Electronics Engineering</option>
@@ -118,7 +121,8 @@
         </select>
         <br>
         <br>
-        <label>Why do you want to participate?</label>
+        <br>
+        <label id="l7">Why do you want to participate?</label>
         <br>
         <textarea name="Write" placeholder="Why do you want to participate?" rows="5" cols="25"></textarea>
         <br>

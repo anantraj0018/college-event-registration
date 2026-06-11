@@ -1,0 +1,230 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color:#f4f7fc;
+    color: #333;
+    line-height: 1.6;
+}
+
+header {
+    background: linear-gradient(135deg, #d0f3b9, #169120);
+    color: white;
+    text-align: center;
+    padding-bottom: 30px;
+    padding-top: 20px;
+    
+
+}
+header h1{
+    margin-bottom: 15px;
+    font-size: 40px;
+    font-weight: bold;
+    color: #0b3d2e;
+}
+
+header p{
+    margin-bottom: 5px;
+    font-size: 18px;
+    color: #155724;
+    font-family: arial,sans-serif;
+}
+nav{
+    padding-top: 20px;
+}
+
+nav a {
+    color:white;
+    text-decoration: none;
+    margin-right: 60px;;
+    font-size: 20px;
+    font-family: arial,sans-serif;
+    font-weight: bold;
+}
+nav a:hover{
+    color:  #ffe66d;
+}
+#about{
+    text-align: center;
+    height: 180px;
+    background-color:white;
+    margin-top: 20px;
+    margin-left: 18%;
+    margin-right: 18%;
+    margin-bottom: 15px;
+    border-radius: 20px;
+    box-shadow:0 2px 10px rgba(0,0,0,0.1);
+}
+#about h2{
+    padding-top: 10px;
+    font-style: arial,sans-serif;
+    font-weight: bold;
+    color: rgb(20, 83, 45);
+
+}
+#about p{
+    padding-top: 15px;
+    font-style: arial,sans-serif;
+    color: rgb(51, 51, 51);
+}
+#schedule{
+    height: 340px;
+    text-align: center;
+    margin-top: 25px;
+    margin-left: 18%;
+    margin-right: 18%;
+    margin-bottom: 25px;
+    box-shadow:0 2px 10px rgba(0,0,0,0.1);
+    border-radius: 10px;
+    background-color: white;
+    padding-top: 10px;
+    color: rgb(20, 83, 45);
+}
+table{
+    width:100%;
+     border-collapse:collapse;
+     margin-top: 15px;
+     
+}
+th{
+     background:#169120;
+     color:white;
+     padding:10px;
+ }
+ td{
+    text-align: center;
+    padding: 10px;
+ }
+ .tr1{
+    background-color:#f2f2f2;;
+ }
+ #register{
+    height: 1200px;
+    background-color: white;
+    margin-left: 18%;
+    margin-right: 18%;
+    margin-top: 30px;
+    margin-bottom: 30px;
+    text-align: center;
+     box-shadow:0 2px 10px rgba(0,0,0,0.1);
+     border-radius: 10px;
+ }
+ #register h2{
+    height: 40px;
+    color: rgb(20, 83, 45);
+    font-family: Arial, Helvetica, sans-serif;
+    padding-top: 10px;
+    text-decoration: underline;
+ }
+
+#l1{
+    padding-right: 71%;
+    font-weight: bold;
+}
+#l2{
+    padding-right: 73.5%;
+    font-weight: bold;
+}
+#l3{
+    padding-right: 67%;
+    font-weight: bold;
+}
+ input[type="text"]{
+    height: 40px;
+    width: 80%;
+    border-radius: 5px;
+    margin-top: 10px;
+    border:1px solid #8bc34a;
+ }
+ #l4{
+    font-weight: bold;
+ }
+ #t101{
+    margin-top: 10px;
+    font-size: 20px;
+ }
+ #t102{
+    margin-top: 10px;
+ }
+ #t103{
+    margin-top:10px;
+ }
+ #l5{
+    font-weight: bold;
+ }
+ #java{
+    margin-top: 10px;
+ }
+ #python{
+   margin-top: 10px;
+ }
+ #html{
+    margin-top: 10px;
+ }
+ #l6{
+    font-weight: bold;
+    margin-right: 70%;
+ }
+ select{
+    width: 80%;
+    height: 38px;
+    border:1px solid #8bc34a;
+    border-radius: 5px;
+    margin-top: 10px;
+ }
+ #l7{
+    font-weight: bold;
+    margin-right: 53.8%;
+ }
+ textarea{
+    width: 80%;
+    height: 15%;
+    border:1px solid #8bc34a;
+    border-radius: 5px;
+    margin-top: 10px;
+ }
+ input[type="submit"]{
+   background:#169120;
+    color:white;
+     border:none;
+     padding:10px 20px;
+     border-radius:5px;
+     margin-left: 10px;
+     cursor: pointer;
+ }
+ input[type="reset"]{
+    background:#169120;
+    color:white;
+    border:none;
+    padding:10px 20px;
+    border-radius:5px;
+    margin-left: 10px;
+    cursor: pointer;
+ }
+ input[type="submit"]:hover{
+    background:#0f6b18;
+ }
+ input[type=reset]:hover{
+    background:#0f6b18;
+ }
+ input[type=reset]:active{
+    background:red;
+ }
+ input[type="submit"]:active{
+    background:rgb(71, 190, 240);
+ }
+ footer{
+    background-color: rgb(11, 61, 46);
+    height: 55px;
+    color: white;
+    text-align: center;
+    padding-top: 15px;
+    padding-bottom: 15px;
+    margin-top: 20px;
+ }
+ 
